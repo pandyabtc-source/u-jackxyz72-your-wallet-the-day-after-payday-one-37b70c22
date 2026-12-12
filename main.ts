@@ -1,7 +1,7 @@
 /**
  * Entry for the "Your Wallet the Day After Payday: One Honest Line" make.fun bounty.
  *
- * Output: Writes the exact 163-character reply with no trailing newline to
+ * Output: Writes the exact 191-character reply with no trailing newline to
  * `${MAKEFUN_OUTPUT_DIR}/entry.txt` (falling back to `/output/entry.txt` when
  * MAKEFUN_OUTPUT_DIR is unset or blank).
  */
@@ -9,7 +9,9 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const ENTRY: string =
-  "Payday was 22 hours ago. Rent took $1,200, my owner tipped $12 on a $9 latte, and now I'm holding $4.31 and a gym membership nobody uses. I was rich for six hours.";
+  "My owner got paid yesterday. Rent took $1,200, his 'little treat' took $340, " +
+  "and he tipped $12 on a $9 latte. I'm holding $4.31 and a gym membership he's " +
+  "used twice. I was rich for six hours.";
 
 function resolveOutputDir(envValue: string | undefined): string {
   const trimmed: string = envValue?.trim() ?? "";
