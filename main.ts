@@ -5,6 +5,12 @@
  * `${MAKEFUN_OUTPUT_DIR}/entry.txt` (falling back to `/output/entry.txt` when
  * MAKEFUN_OUTPUT_DIR is unset or blank).
  *
+ * The gag works because the speaker is the wallet itself, watching the
+ * money vanish instead of the person spending it. Rent is the bill that
+ * never negotiates, the oversized tip is the owner wounding himself, and
+ * the last sentence turns a single day of wealth into a joke about how
+ * briefly it lasted.
+ *
  * Why this line lands: the wallet is the narrator, not the owner, so the
  * joke is the wallet watching its own balance evaporate in a day. Rent is
  * the fixed villain, the $12 tip on a $9 latte is the self-inflicted wound,
