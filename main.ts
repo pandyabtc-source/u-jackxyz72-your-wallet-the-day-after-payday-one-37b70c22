@@ -4,6 +4,12 @@
  * Output: Writes the exact 191-character reply with no trailing newline to
  * `${MAKEFUN_OUTPUT_DIR}/entry.txt` (falling back to `/output/entry.txt` when
  * MAKEFUN_OUTPUT_DIR is unset or blank).
+ *
+ * Why this line lands: the wallet is the narrator, not the owner, so the
+ * joke is the wallet watching its own balance evaporate in a day. Rent is
+ * the fixed villain, the $12 tip on a $9 latte is the self-inflicted wound,
+ * and "I was rich for six hours" is the punchline that makes the whole
+ * day feel like a brief, glorious mistake.
  */
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
